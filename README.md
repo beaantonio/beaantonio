@@ -4,7 +4,7 @@
 
 Licensed geologist working in GIS, remote sensing and data analysis, based in the Philippines.
 
-I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on forecasting agricultural drought and corn yield in Cagayan, my home province.
+I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on monitoring rainfall and connecting it to corn yield in Cagayan, my home province.
 
 - **[Curriculum vitae](https://github.com/beaantonio/beaantonio/blob/main/cv.md)**: education, work experience, awards and skills
 - **[Maps](https://github.com/beaantonio/beaantonio/blob/main/maps/README.md)**: land cover, roads and an interactive budget map

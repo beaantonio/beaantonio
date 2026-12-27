@@ -5,7 +5,7 @@
 ## Education
 
 **Master in Climate Resilience and Sustainable Development Management** · Cagayan State University · Aug 2025 – expected Apr 2027
-- Thesis in progress: *Developing a machine learning model for Cagayan: Monitoring agricultural drought and connecting to corn crop yield*
+- Thesis in progress: rainfall monitoring and corn crop yield in Cagayan, using machine learning
 - Courses include Geospatial Technology Application, Climate and Disaster Risk Assessment, Climate and Disaster Hazard Science, and Disaster Risk Reduction, Rescue and Rehabilitation Operations Management
 
 **Preparation for the Geologist Licensure Examination** · Self-study · Aug 2022 – Nov 2022
