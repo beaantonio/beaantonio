@@ -23,11 +23,11 @@ h1{font-size:clamp(64px,9vw,128px);line-height:.86}h2{font-size:clamp(48px,6vw,7
 .side a:hover{background:none;text-decoration:underline;text-decoration-color:var(--sun)}
 .side a[aria-current]{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:5px;text-underline-offset:5px}
 .side .out{margin-top:auto}
-main{padding:44px clamp(18px,4.5vw,72px) 80px clamp(18px,3vw,48px);max-width:1180px}
+main{border-left:2px solid var(--ink);min-height:100vh;padding:44px clamp(18px,4.5vw,72px) 80px clamp(18px,3vw,48px);max-width:1180px}
 .js section[hidden]{display:none}section+section{margin-top:72px}.js section+section{margin-top:0}
-.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:28px 48px;align-items:end;margin-bottom:52px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:28px 48px;align-items:end;margin-bottom:52px}
 .top h1{grid-column:1/-1}.top p{margin:0;font-size:20px;line-height:1.5;max-width:56ch;align-self:start}
-.top figure{margin:0}.top img{display:block;width:100%}.top figcaption{font-size:15px;margin-top:6px}
+.top img{display:block;width:100%}
 .intro{color:var(--soft);max-width:64ch;margin:0 0 28px}
 .index>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 28px;border-top:2px solid var(--ink);padding:14px 0 24px}
 .index h2{font-size:27px;line-height:1.15;margin:0}
@@ -55,10 +55,10 @@ figure{margin:18px 0 0}img,video{max-width:100%;height:auto}figcaption{color:var
  body{display:block}html{scroll-padding-top:68px}
  .side{height:auto;background:#fff;z-index:2;padding:4px 18px;flex-direction:row;overflow-x:auto;scrollbar-width:none;border-bottom:2px solid var(--ink);font-size:21px}
  .side .out{display:none}.side nav{display:flex;flex:none;gap:22px}.side a{white-space:nowrap;flex:none}
- main{padding-top:28px}.map.portrait{display:block}
+ main{padding-top:28px;border-left:0}.map.portrait{display:block}
 }
 @media(max-width:640px){
- .top{grid-template-columns:minmax(0,1fr);gap:20px}.top p{font-size:18px}
+ .top{grid-template-columns:minmax(0,1fr);gap:20px}.top img{max-width:300px}.top p{font-size:18px}
  .index>div,article,dl div{grid-template-columns:minmax(0,1fr)}.index li{grid-template-columns:minmax(0,1fr)}
 }
 @media print{.side,.filters{display:none}body{display:block}.js section[hidden]{display:block}}
@@ -76,7 +76,7 @@ figure{margin:18px 0 0}img,video{max-width:100%;height:auto}figcaption{color:var
 <section id="overview">
 <div class="top"><h1>Jema Beatrix Antonio</h1>
 <p>Licensed geologist working in GIS, remote sensing and data analysis. I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on monitoring rainfall and connecting it to corn yield in Cagayan, my home province.</p>
-<figure><img src="volunteer/images/abulug-fishing-boats-2023.png" width="594" height="395" alt="Yellow fishing boats moored on the shore at Abulug under a grey sky"><figcaption>Abulug, Cagayan, where I volunteered on a <a href="#abulug">coastal assessment</a>. My photo, 2023.</figcaption></figure></div>
+<img src="site/jema-beatrix-antonio.jpg" width="800" height="800" alt="Portrait of Jema Beatrix Antonio"></div>
 <div class="index">
 <div><h2>Work</h2><ul>
 <li><div><a href="#global-geologica">Geologist</a><p>Global Geologica</p></div><span class="d">Sep 2025 – present</span></li>
