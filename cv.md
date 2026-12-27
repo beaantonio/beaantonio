@@ -26,23 +26,25 @@
 Work for employers is described in words only, because the data and code belong to them or their clients.
 
 **Geologist, Global Geologica** · Clark, Pampanga · Sep 2025 – present
-- Lead the migration of Excel-based drilling and assay workbooks into a structured database, and manage its access, version control, backups and audit trail
-- Validate laboratory and drillhole data, and run exploratory data analysis on drilling and geochemical datasets
-- Develop and maintain WebGIS maps and dashboards that publish validated drilling, geochemical and tenement data to the exploration team
-- Deliver database management training for geologists ([2026 training speakers, public post](https://web.facebook.com/share/p/1cBBioange/))
+- Perform exploratory data analysis on drilling and geochemical datasets, including summary statistics, distribution assessment, log-transformation, outlier detection, and grade analysis by domain and lithology with sample-length weighting, compositing, and top-cut assessment
+- Lead the migration of legacy Excel-based drilling and assay workbooks into a structured database environment, and manage access, version control, backups, and the audit trail thereafter
+- Validate incoming laboratory data against the submission manifest, and drillhole data for collar accuracy, survey continuity, interval gaps and overlaps, and total depth consistency
+- Develop and maintain interactive WebGIS maps and dashboards that publish validated drilling, geochemical, and tenement data to the exploration team for active field and project coordination
+- Deliver database management training for geologists under the Global Geologica training program, since January 2026 ([2026 training speakers, Facebook](https://web.facebook.com/share/p/1cBBioange/))
 
 **Data Analyst and Report Specialist II, Zeitview (formerly DroneBase)** · Remote · Dec 2023 – Sep 2025
-- Delivered 300+ GIS, Python and Excel reports within 11 months, for solar sites from 1 MW to 500 MW
-- Performed quality assurance and quality control on drone and aerial imagery for 1 to 100 MW sites
-- Mentored junior data analysts in solar field imagery analysis
+- Mentored junior data analysts, providing technical explanations to ensure accuracy in solar field imagery analysis and photovoltaic assessments, supporting solution development for solar sites
+- Generated and delivered 300+ GIS, Python, and Excel-based data reports within 11 months, analyzing solar sites ranging from 1 MW to 500 MW for the identification of potential power losses
+- Performed quality assurance and quality control (QA/QC) for 1 to 100 MW sites which are captured using drone and aerial imagery, ensuring data integrity before initiating analysis
 
 **Data Analyst and Report Specialist, NovaSource Power Services** · Muntinlupa City · Feb 2023 – Nov 2023
-- Interpreted aerial imagery of solar sites across North America
-- Structured sites from satellite imagery into SQLite, CSV and JSON files, managing up to 15 GB of data
+- Analyzed and interpreted solar aerial field imagery data for sites across North America using proprietary software, ensuring accurate assessments for performance and remediation needs
+- Structured solar panel sites using satellite imagery to produce SQLite, CSV, and JSON files, generating detailed reports and managing up to 15 GB of data for quarterly site-remediation checks
 
 **Student Research Assistant, Earth Resources Laboratory, National Institute of Geological Sciences** · UP Diliman · Aug 2019 – Jul 2022
-- Assisted in the analysis of over 50 rock and mineral samples for two petrology and petrography projects
-- Extracted data from 20 rock sample images with Python, Matlab and ImageJ, and applied regression and machine learning
+- Supported the completion of 2 Petrology and Petrography laboratory projects by assisting in the analysis of over 50 rock and mineral samples, contributing to master's theses and private company research
+- Gathered data from 20 rock sample images using Python, Matlab and ImageJ feature extraction, analyzed data using Regression, and applied Machine Learning to Mineralogy and Petrology research topics
+- Developed basic understanding in Geothermal Resource Development particularly on geochemistry, geophysics, and geothermal well drilling and testing
 
 ## Skills
 
