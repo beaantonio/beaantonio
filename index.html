@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jema Beatrix Antonio</title>
+<meta name="description" content="Portfolio of Jema Beatrix Antonio, licensed geologist working in GIS, remote sensing and data analysis.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23063f49'/%3E%3Cpath d='M7 9h12M11 16h14M7 23h9' stroke='%23ffb48f' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#10262b;--soft:#4c6166;--line:#d9e2e3;--deep:#063f49;--edu:#0a7fa8;--work:#d9541e;--vol:#6d4fb3}
+*{box-sizing:border-box;min-width:0}
+html{height:100%;scroll-padding-top:24px}
+body{margin:0;min-height:100%;display:grid;grid-template-columns:232px minmax(0,1fr);background:#fff;color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif}
+a{color:#006a75;text-underline-offset:3px}a:hover{color:var(--work)}
+:focus-visible{outline:3px solid var(--work);outline-offset:2px;border-radius:4px}
+h1,h2{font-stretch:82%;font-weight:680;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:8px}
+h3{font-size:18px;line-height:1.3;margin:0}
+.side{background:var(--deep);color:#fff;position:sticky;top:0;height:100vh;padding:28px 16px;display:flex;flex-direction:column;overflow:auto}
+.side a{color:#d3e6e8;text-decoration:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px}
+.side a:hover{background:#0c5460;color:#fff}.side a[aria-current]{background:#fff;color:var(--deep);font-weight:600}
+.side .name{font-stretch:82%;font-weight:680;font-size:21px;line-height:1.15;color:#fff;margin-bottom:20px}
+.side .name:hover{background:none}
+.side .out{margin-top:auto;padding-top:20px}
+main{padding:clamp(24px,4vw,52px) clamp(16px,4.5vw,64px) 64px;max-width:1240px}
+.js section[hidden]{display:none}section+section{margin-top:72px}.js section+section{margin-top:0}
+.lead{font-size:18px;max-width:62ch;margin:14px 0 0}.intro{color:var(--soft);max-width:64ch;margin:0 0 28px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:32px 0 40px;padding:0;list-style:none;border-block:1px solid var(--line)}
+.facts a{display:block;padding:16px 12px 16px 0;color:var(--soft);text-decoration:none;height:100%}
+.facts b{display:block;color:var(--ink);font-size:32px;font-stretch:82%;line-height:1.1;font-weight:680}.facts a:hover,.facts a:hover b{color:var(--work)}
+.tl h3{font-size:15px;margin:18px 0 4px;display:flex;align-items:center;gap:8px}.tl h3 b{width:12px;height:12px;border-radius:3px;background:var(--c)}
+.edu{--c:var(--edu)}.work{--c:var(--work)}.vol{--c:var(--vol)}
+.row,.axis{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr) 128px;gap:16px;align-items:center}
+.row{min-height:32px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.25;border-radius:6px}
+.row:hover{background:#f0f6f6;color:var(--ink)}.row:hover .n{text-decoration:underline}
+.d{color:var(--soft);font-size:13px}
+.t{position:relative;height:32px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 10%)}
+.t u{position:absolute;top:9px;height:14px;min-width:6px;border-radius:4px;background:var(--c)}
+.t u.exp::after{content:"";position:absolute;inset:0 0 0 var(--now);border-radius:0 4px 4px 0;background:repeating-linear-gradient(115deg,#fff 0 3px,transparent 3px 7px)}
+.axis div{position:relative;height:20px}.axis i{position:absolute;font-style:normal;font-size:13px;color:var(--soft);transform:translateX(-2px)}
+article{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:22px 0;border-top:1px solid var(--line)}
+article:target h3{color:var(--work)}
+.when{margin:2px 0 0;color:var(--soft);font-size:15px}.sub{margin:2px 0 0;color:var(--soft)}
+article ul{margin:10px 0 0;padding-left:18px;max-width:70ch}article li{margin:4px 0}cite{font-style:italic}
+.group{margin:40px 0 12px;font-size:22px;font-stretch:82%;font-weight:680}
+dl{margin:0}dl div{display:grid;grid-template-columns:210px minmax(0,1fr);gap:4px 28px;padding:12px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
+.filters{display:none;flex-wrap:wrap;gap:8px;margin:0 0 24px}.js .filters{display:flex}
+button{font:inherit;min-height:44px;padding:0 16px;border:1px solid #a9bcbf;border-radius:22px;background:#fff;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--deep)}button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.certs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:32px 24px}
+.certs>li[hidden]{display:none}.certs img{display:block;width:100%;height:auto;aspect-ratio:640/453;object-fit:contain;background:#eaf1f1;border:1px solid var(--line);margin-bottom:10px}
+.certs>li>a{color:var(--ink);text-decoration:none;line-height:1.3;display:block}.certs>li>a:hover strong{text-decoration:underline;color:#006a75}.certs>li>a:hover img{border-color:var(--deep)}
+.certs p{margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.45}
+details{font-size:15px;margin-top:6px}summary{cursor:pointer;color:#006a75;min-height:32px}details ul{padding-left:18px;margin:4px 0}
+figure{margin:16px 0 0}img,video{max-width:100%;height:auto}figcaption{color:var(--soft);font-size:15px;margin-top:8px;max-width:70ch}.tall img{max-width:300px}
+.map{margin:0 0 52px}.map h3{font-size:22px;font-stretch:82%;font-weight:680;margin-bottom:12px}.map img,.map video{display:block;width:100%;border:1px solid var(--line)}
+.map.portrait{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:0 32px;align-items:end}.map.portrait h3{grid-column:1/-1}
+footer{grid-column:2;padding:20px clamp(16px,4.5vw,64px) 32px;color:var(--soft);font-size:15px}
+@media(max-width:1080px){.axis i:nth-child(even){display:none}}
+@media(max-width:900px){
+ body{display:block}html{scroll-padding-top:76px}
+ .side{height:auto;z-index:2;padding:8px max(8px,calc(4.5vw - 12px));flex-direction:row;gap:2px;overflow-x:auto;scrollbar-width:none}
+ .side .name,.side .out{display:none}.side nav{display:flex;flex:none}.side a{white-space:nowrap;flex:none}
+ article{grid-template-columns:1fr}.map.portrait{display:block}
+}
+@media(min-width:901px){.side nav{display:block}}
+@media(max-width:640px){
+ .facts{grid-template-columns:1fr 1fr}.facts li:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .row{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:7px 0 4px}.row .t{grid-row:2;grid-column:1/-1;height:18px}.row .t u{top:3px;height:11px}
+ .axis{display:block}.axis i:nth-child(even){display:none}.d{text-align:right}
+ dl div{grid-template-columns:1fr}
+}
+@media print{.side,.filters{display:none}body{display:block}.js section[hidden]{display:block}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<header class="side">
+<a class="name" href="#overview">Jema Beatrix Antonio</a>
+<nav aria-label="Sections">
+<a href="#overview">Overview</a><a href="#experience">Experience</a><a href="#education">Education and awards</a><a href="#certificates">Certificates</a><a href="#maps">Maps</a><a href="#volunteer">Volunteer work</a>
+</nav>
+<div class="out"><a href="https://www.linkedin.com/in/jema-beatrix-antonio">LinkedIn</a></div>
+</header>
+<main>
+<section id="overview">
+<h1>Jema Beatrix Antonio</h1>
+<p class="lead">Licensed geologist working in GIS, remote sensing and data analysis. I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on forecasting agricultural drought and corn yield in Cagayan, my home province.</p>
+<ul class="facts">
+<li><a href="#experience"><b>4</b>work roles</a></li>
+<li><a href="#certificates"><b>12</b>trainings and courses</a></li>
+<li><a href="#maps"><b>3</b>sample maps</a></li>
+<li><a href="#volunteer"><b>6</b>volunteer and leadership roles</a></li>
+</ul>
+<h2 style="font-size:24px">Study, work and volunteering since 2018</h2>
+<div class="tl" id="tl"><div class="axis" aria-hidden="true"><span></span><div><i style="left:0.0%">2018</i><i style="left:10.0%">2019</i><i style="left:20.0%">2020</i><i style="left:30.0%">2021</i><i style="left:40.0%">2022</i><i style="left:50.0%">2023</i><i style="left:60.0%">2024</i><i style="left:70.0%">2025</i><i style="left:80.0%">2026</i><i style="left:90.0%">2027</i></div><span></span></div>
+<h3 class="edu"><b></b>Education</h3>
+<a class="row edu" href="#bs-geology"><span class="n">BS Geology, UP Diliman</span><span class="t"><u style="left:5.9%;width:39.90%"></u></span><span class="d">Aug 2018 – Jul 2022</span></a>
+<a class="row edu" href="#licensure"><span class="n">Licensure exam preparation</span><span class="t"><u style="left:45.8%;width:3.40%"></u></span><span class="d">Aug – Nov 2022</span></a>
+<a class="row edu" href="#masters"><span class="n">Master&#x27;s in climate resilience, CSU</span><span class="t"><u style="left:75.9%;width:17.40%"></u></span><span class="d">Aug 2025 – Apr 2027 (expected)</span></a>
+<h3 class="work"><b></b>Work</h3>
+<a class="row work" href="#nigs"><span class="n">Student Research Assistant, NIGS</span><span class="t"><u style="left:15.8%;width:30.00%"></u></span><span class="d">Aug 2019 – Jul 2022</span></a>
+<a class="row work" href="#novasource"><span class="n">Data Analyst, NovaSource</span><span class="t"><u style="left:50.9%;width:8.30%"></u></span><span class="d">Feb – Nov 2023</span></a>
+<a class="row work" href="#zeitview"><span class="n">Data Analyst II, Zeitview</span><span class="t"><u style="left:59.2%;width:18.20%"></u></span><span class="d">Dec 2023 – Sep 2025</span></a>
+<a class="row work" href="#global-geologica"><span class="n">Geologist, Global Geologica</span><span class="t"><u data-s="2025.74" style="left:77.4%;width:10.00%"></u></span><span class="d">Sep 2025 – present</span></a>
+<h3 class="vol"><b></b>Volunteering and leadership</h3>
+<a class="row vol" href="#covid"><span class="n">COVID Volunteer Network</span><span class="t"><u style="left:21.7%;width:1.60%"></u></span><span class="d">Mar – Apr 2020</span></a>
+<a class="row vol" href="#gems"><span class="n">UP Geology Majors&#x27; Society</span><span class="t"><u style="left:24.2%;width:10.80%"></u></span><span class="d">Jun 2020 – Jun 2021</span></a>
+<a class="row vol" href="#bangon"><span class="n">Bangon Cagayan relief drive</span><span class="t"><u style="left:28.4%;width:0.80%"></u></span><span class="d">Nov 2020</span></a>
+<a class="row vol" href="#magpasmile"><span class="n">Magpasmile and Adopt-a-School</span><span class="t"><u style="left:33.3%;width:0.90%"></u></span><span class="d">May 2021</span></a>
+<a class="row vol" href="#abulug"><span class="n">Abulug coastal assessment</span><span class="t"><u style="left:49.2%;width:2.40%"></u></span><span class="d">Dec 2022 – Feb 2023</span></a>
+<a class="row vol" href="#asci"><span class="n">Agriculture Services Convergence Initiative</span><span class="t"><u style="left:50.9%;width:2.40%"></u></span><span class="d">Feb – Apr 2023</span></a></div>
+</section>
+<section id="experience"><h2>Experience</h2><p class="intro">Work for employers is described in words only, because the data and code belong to them or their clients.</p>
+<article id="global-geologica"><p class="when">Sep 2025 – present</p><div><h3>Geologist</h3><p class="sub">Global Geologica, Clark, Pampanga</p><ul><li>Lead the migration of Excel-based drilling and assay workbooks into a structured database, and manage its access, version control, backups and audit trail</li><li>Validate laboratory and drillhole data, and run exploratory data analysis on drilling and geochemical datasets</li><li>Develop and maintain WebGIS maps and dashboards that publish validated drilling, geochemical and tenement data to the exploration team</li><li>Deliver database management training for geologists (<a href="https://web.facebook.com/share/p/1cBBioange/">2026 training speakers, Facebook</a>)</li></ul></div></article><article id="zeitview"><p class="when">Dec 2023 – Sep 2025</p><div><h3>Data Analyst and Report Specialist II</h3><p class="sub">Zeitview, formerly DroneBase. Remote</p><ul><li>Delivered 300+ GIS, Python and Excel reports within 11 months, for solar sites from 1 MW to 500 MW</li><li>Performed quality assurance and quality control on drone and aerial imagery for 1 to 100 MW sites</li><li>Mentored junior data analysts in solar field imagery analysis</li></ul></div></article><article id="novasource"><p class="when">Feb – Nov 2023</p><div><h3>Data Analyst and Report Specialist</h3><p class="sub">NovaSource Power Services, Muntinlupa City</p><ul><li>Interpreted aerial imagery of solar sites across North America</li><li>Structured sites from satellite imagery into SQLite, CSV and JSON files, managing up to 15 GB of data</li></ul></div></article><article id="nigs"><p class="when">Aug 2019 – Jul 2022</p><div><h3>Student Research Assistant</h3><p class="sub">Earth Resources Laboratory, National Institute of Geological Sciences, UP Diliman</p><ul><li>Assisted in the analysis of over 50 rock and mineral samples for two petrology and petrography projects</li><li>Extracted data from 20 rock sample images with Python, Matlab and ImageJ, and applied regression and machine learning</li></ul></div></article>
+<h3 class="group">Skills</h3><dl><div><dt>GIS and remote sensing</dt><dd>ArcGIS Pro, QGIS, WebGIS maps and dashboards, satellite, drone and aerial imagery analysis</dd></div><div><dt>Programming</dt><dd>Python, R, Matlab, ImageJ feature extraction</dd></div><div><dt>Data and databases</dt><dd>SQL, SQLite, CSV and JSON structuring, database migration and validation</dd></div><div><dt>Analytics and visualisation</dt><dd>Microsoft Excel, Power BI, Tableau</dd></div><div><dt>Methods</dt><dd>Exploratory data analysis, regression, machine learning, QA/QC</dd></div><div><dt>Languages</dt><dd>Filipino (mother tongue), English (IELTS Academic, overall band 8.0, December 2026)</dd></div><div><dt>International teams</dt><dd>Colleagues in India, Canada and the United States at NovaSource and Zeitview, and in the United States and Australia at Global Geologica</dd></div></dl></section>
+<section id="education"><h2>Education and awards</h2>
+<article id="masters"><p class="when">Aug 2025 – Apr 2027 (expected)</p><div><h3>Master in Climate Resilience and Sustainable Development Management</h3><p class="sub">Cagayan State University</p><ul><li>Thesis in progress: <cite>Developing a machine learning model for Cagayan: Monitoring agricultural drought and connecting to corn crop yield</cite></li><li>Courses include Geospatial Technology Application, Climate and Disaster Risk Assessment, Climate and Disaster Hazard Science, and Disaster Risk Reduction, Rescue and Rehabilitation Operations Management</li></ul></div></article><article id="licensure"><p class="when">Aug – Nov 2022</p><div><h3>Preparation for the Geologist Licensure Examination</h3><p class="sub">Self-study</p><ul><li>Passed in November 2022</li></ul></div></article><article id="bs-geology"><p class="when">Aug 2018 – Jul 2022</p><div><h3>Bachelor of Science in Geology</h3><p class="sub">University of the Philippines Diliman</p><ul><li>Thesis: <cite>Crystal Size Distribution of Plagioclase Phenocrysts of the 1969 Mt. Tabaro Lava Flow: Quantification of Crystallization History through Textural Parameters</cite></li></ul></div></article>
+<h3 class="group">Awards, licences and memberships</h3><article id="award-licence"><p class="when">28 Dec 2022</p><div><h3>Licensed Geologist</h3><p class="sub">Professional Regulation Commission, Philippines</p></div></article><article id="award-csc"><p class="when">2 Mar 2025</p><div><h3>Career Service Professional Eligibility</h3><p class="sub">Civil Service Commission, Philippines. Rating of 92.60%</p></div></article><article id="award-deans"><p class="when">2018 – 2021</p><div><h3>College Scholar (Dean's List)</h3><p class="sub">University of the Philippines Diliman. 1st semester AY 2018–2019, 1st and 2nd semesters AY 2020–2021</p></div></article><article id="award-gokongwei"><p class="when">Feb 2021</p><div><h3>Gokongwei cash grant</h3><p class="sub">"Be My Lab Partner" initiative, UP College of Science</p></div></article><article id="award-dost"><p class="when">Aug 2018 – Aug 2020</p><div><h3>Merit Scholar</h3><p class="sub">DOST Science Education Institute</p></div></article><article id="gsp"><p class="when">Dec 2022 – present</p><div><h3>Member, Geological Society of the Philippines</h3><p class="sub"><a href="certificates/geological-society-philippines-oath-2022.png">Oath of membership</a></p></div></article></section>
+<section id="certificates"><h2>Certificates</h2><p class="intro">Select a certificate to open it in full.</p>
+<div class="filters" role="group" aria-label="Filter certificates"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="gis" aria-pressed="false">GIS and mapping</button><button type="button" data-f="data" aria-pressed="false">Data analysis</button><button type="button" data-f="geo" aria-pressed="false">Geology</button></div>
+<ul class="certs">
+<li id="esri-spatial-data-science-2026" data-k="gis"><a href="certificates/esri-spatial-data-science-2026.pdf"><img src="site/thumbs/esri-spatial-data-science-2026.jpg" alt="" loading="lazy" width="640" height="453"><strong>Spatial Data Science: The New Frontier in Analytics</strong></a><p>Esri<br>30 Oct 2026<br>MOOC, 6 weeks</p></li>
+<li id="global-geologica-graduate-training-2025" data-k="geo"><a href="certificates/global-geologica-graduate-training-2025.png"><img src="site/thumbs/global-geologica-graduate-training-2025.jpg" alt="" loading="lazy" width="640" height="453"><strong>Graduate Training Program</strong></a><p>Global Geologica<br>13 – 22 Jan 2025<br>Trainee</p></li>
+<li id="google-data-analytics-2024" data-k="data"><a href="certificates/google-data-analytics-2024.pdf"><img src="site/thumbs/google-data-analytics-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Google Data Analytics Professional Certificate</strong></a><p>Google, through Coursera<br>30 Dec 2024<br>8 courses</p><details><summary>See the 8 course certificates</summary><ul><li><a href="certificates/google-data-analytics-courses/1-foundations-data-data-everywhere.pdf">Foundations: Data, Data, Everywhere</a></li><li><a href="certificates/google-data-analytics-courses/2-ask-questions.pdf">Ask Questions to Make Data-Driven Decisions</a></li><li><a href="certificates/google-data-analytics-courses/3-prepare-data-for-exploration.pdf">Prepare Data for Exploration</a></li><li><a href="certificates/google-data-analytics-courses/4-process-data-from-dirty-to-clean.pdf">Process Data from Dirty to Clean</a></li><li><a href="certificates/google-data-analytics-courses/5-analyze-data-to-answer-questions.pdf">Analyze Data to Answer Questions</a></li><li><a href="certificates/google-data-analytics-courses/6-share-data-through-visualization.pdf">Share Data Through the Art of Visualization</a></li><li><a href="certificates/google-data-analytics-courses/7-data-analysis-with-r.pdf">Data Analysis with R Programming</a></li><li><a href="certificates/google-data-analytics-courses/8-capstone-case-study.pdf">Capstone: Complete a Case Study</a></li></ul></details></li>
+<li id="datasense-power-bi-internship-2024" data-k="data"><a href="certificates/datasense-power-bi-internship-2024.pdf"><img src="site/thumbs/datasense-power-bi-internship-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Power BI Data Analytics Internship</strong></a><p>DataSense Analytics<br>1 Jun – 30 Aug 2024<br>240 hours. Built dashboards on student progress, and on disaster-affected populations and carbon emissions</p></li>
+<li id="datasense-power-bi-data-analyst-2024" data-k="data"><a href="certificates/datasense-power-bi-data-analyst-2024.pdf"><img src="site/thumbs/datasense-power-bi-data-analyst-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Microsoft Power BI Data Analyst Professional</strong></a><p>DataSense Analytics<br>30 Apr 2024<br>40 hours</p></li>
+<li id="hot-open-field-mapping-tools-2024" data-k="gis"><a href="certificates/hot-open-field-mapping-tools-2024.pdf"><img src="site/thumbs/hot-open-field-mapping-tools-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Open Field Mapping Tools for Individual and Coordinated Projects</strong></a><p>Open Mapping Guru, HOT / Open Mapping Hub Asia-Pacific<br>23 Mar 2024</p></li>
+<li id="hot-open-drone-imagery-2024" data-k="gis"><a href="certificates/hot-open-drone-imagery-2024.pdf"><img src="site/thumbs/hot-open-drone-imagery-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Collecting and Sharing Open Drone Imagery for Mapping</strong></a><p>Open Mapping Guru, HOT / Open Mapping Hub Asia-Pacific<br>1 Mar 2024</p></li>
+<li id="datasense-excel-mo200-2024" data-k="data"><a href="certificates/datasense-excel-mo200-2024.pdf"><img src="site/thumbs/datasense-excel-mo200-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Microsoft Office Specialist: Excel Associate (MO-200) Certification Training Program</strong></a><p>DataSense Analytics<br>1 Feb 2024<br>40 hours</p></li>
+<li id="datacamp-data-analysis-in-excel-2024" data-k="data"><a href="certificates/datacamp-data-analysis-in-excel-2024.pdf"><img src="site/thumbs/datacamp-data-analysis-in-excel-2024.jpg" alt="" loading="lazy" width="640" height="453"><strong>Data Analysis in Excel</strong></a><p>DataCamp<br>22 Jan 2024<br>3 hours</p></li>
+<li id="datacamp-intermediate-sql-2023" data-k="data"><a href="certificates/datacamp-intermediate-sql-2023.pdf"><img src="site/thumbs/datacamp-intermediate-sql-2023.jpg" alt="" loading="lazy" width="640" height="453"><strong>Intermediate SQL</strong></a><p>DataCamp<br>11 Oct 2023<br>4 hours</p></li>
+<li id="datacamp-introduction-to-sql-2023" data-k="data"><a href="certificates/datacamp-introduction-to-sql-2023.pdf"><img src="site/thumbs/datacamp-introduction-to-sql-2023.jpg" alt="" loading="lazy" width="640" height="453"><strong>Introduction to SQL</strong></a><p>DataCamp<br>7 Oct 2023<br>2 hours</p></li>
+<li id="datacamp-introduction-to-tableau-2023" data-k="data"><a href="certificates/datacamp-introduction-to-tableau-2023.pdf"><img src="site/thumbs/datacamp-introduction-to-tableau-2023.jpg" alt="" loading="lazy" width="640" height="453"><strong>Introduction to Tableau</strong></a><p>DataCamp<br>29 Sep 2023<br>6 hours</p></li>
+<li id="geological-society-philippines-oath-2022" data-k="geo"><a href="certificates/geological-society-philippines-oath-2022.png"><img src="site/thumbs/geological-society-philippines-oath-2022.jpg" alt="" loading="lazy" width="640" height="453"><strong>Oath of Membership</strong></a><p>Geological Society of the Philippines<br>20 Dec 2022<br>Member since December 2022</p></li>
+</ul></section>
+<section id="maps"><h2>Maps</h2><p class="intro">Select a still map to open it at full size.</p>
+<figure class="map" id="dpwh-map"><h3>Public works budget by province, Philippines</h3><video controls muted playsinline preload="none" poster="site/dpwh-poster.jpg" width="1280" height="806" src="maps/dpwh-budget-interactive-map.mp4"></video><figcaption>Recording of an interactive map of what each province's Department of Public Works and Highways district offices receive in House Bill 10858, next to the proposed 2027 national budget. Data: BetterGov.ph, PSA 2024; boundaries from PSA and NAMRIA. Made with agentic coding (AI-assisted).</figcaption></figure>
+<figure class="map" id="ilocos-norte-map"><h3>Land use and land cover, Ilocos Norte, 2026 (2023 data)</h3><a href="maps/ilocos-norte-land-cover-2026.png"><img src="maps/ilocos-norte-land-cover-preview.jpg" width="1600" height="1131" loading="lazy" alt="Land use and land cover map of Ilocos Norte with the area of each class"></a><figcaption>Seven land cover classes at 10 m resolution. Trees cover 58% of the mapped province and crops 13%. Data: Esri and Impact Observatory Annual Land Use/Land Cover 2023 (Sentinel-2); boundaries from PSA/PhilGIS. Made in QGIS.</figcaption></figure>
+<figure class="map portrait" id="metro-manila-map"><h3>Major roads of Metro Manila, 2026</h3><a href="maps/metro-manila-roads-2026.png"><img src="maps/metro-manila-roads-preview.jpg" width="1000" height="1414" loading="lazy" alt="Map of the motorways, trunk roads and primary roads of Metro Manila"></a><figcaption>Every motorway, trunk and primary road in the region. Data: OpenStreetMap contributors (ODbL), November 2026. Made in QGIS.</figcaption></figure></section>
+<section id="volunteer"><h2>Volunteer work</h2><p class="intro">Coastal research, disaster relief and student leadership.</p>
+<h3 class="group">Technical programs</h3><article id="asci"><p class="when">Feb – Apr 2023</p><div><h3>Agriculture Services Convergence Initiative</h3><p class="sub">Project Volunteer, for the House of Representatives of the Philippines. Online</p><ul><li>Helped prepare a presentation on the initiative before the House of Representatives, which preceded the formation of the Ad Hoc Committee on Agriculture Services Convergence Initiative</li></ul></div></article><article id="abulug"><p class="when">Dec 2022 – Feb 2023</p><div><h3>Environmental and coastal assessment of Abulug</h3><p class="sub">Project Research Volunteer. Abulug, Cagayan</p><ul><li>Joined fieldwork in over 20 barangays with local government officials, environmental planners and local engineers</li><li>Did GIS mapping and research over two months, looking at social and environmental systems</li><li>Authored a policy recommendation paper with 10+ programs, projects, activities and engineering measures for coastal communities in Northern Cagayan</li></ul><figure><img src="volunteer/images/abulug-fishing-boats-2023.png" width="594" height="395" loading="lazy" alt="Fishing boats moored on the shore at Abulug under a grey sky"><figcaption>Fishing boats at the assessed coastal area, 21 January 2023. Photo taken by me.</figcaption></figure></div></article>
+<h3 class="group">Disaster response</h3><article id="bangon"><p class="when">Nov 2020</p><div><h3>Bangon Cagayan relief drive (Typhoon Ulysses)</h3><p class="sub">Volunteer, UP Anna Na Cagayan, with iSaved. Tuguegarao City</p><ul><li>Handled the collection, packing and distribution of basic goods to flood-affected families in Cattaggaman Nuevo, Linao Norte and Capatan</li></ul><p><a href="https://www.facebook.com/share/1DjAHMrriT/">Distribution post, Facebook</a></p></div></article><article id="covid"><p class="when">Mar – Apr 2020</p><div><h3>COVID Volunteer Network</h3><p class="sub">Volunteer. Tuguegarao City</p><ul><li>Worked with 26 youth leaders and barangay officials to help indigent families receive shelter, food and basic services</li><li>Sourced supplies and handled the accounting for P80,000 in donations</li></ul><figure class="tall"><img src="volunteer/images/covid-volunteer-network-2020.png" width="558" height="744" loading="lazy" alt="Me in a face mask handing food supplies to a resident, who is seen from behind"><figcaption>Giving food supplies to a resident at the Centro 9 barangay hall, April 2020.</figcaption></figure><p><a href="https://www.facebook.com/COVIDRRVN">COVID Volunteer Network page, Facebook</a></p></div></article>
+<h3 class="group">Leadership</h3><article id="magpasmile"><p class="when">May 2021</p><div><h3>Project Head, Magpasmile and Adopt-a-School</h3><p class="sub">UP Anna Na Cagayan. Cagayan</p><ul><li>Headed logistics, purchasing and transportation for two outreach projects that delivered 100+ sets of school and office supplies, plus food packages, to low-income families in rural Cagayan</li></ul><p><a href="https://www.facebook.com/share/p/1HUgQ5aa2b/">Outreach post, Facebook</a></p></div></article><article id="gems"><p class="when">Jun 2020 – Jun 2021</p><div><h3>Finance Executive, UP Geology Majors' Society</h3><p class="sub">University of the Philippines Diliman</p><ul><li>Led a 5-person finance and marketing team that planned income-generating projects</li><li>Created a 3-point digital strategy for immediate use during the pandemic</li><li>The organisation's funds grew by 20%</li></ul></div></article></section>
+</main>
+<script>
+{
+const secs=[...document.querySelectorAll('main>section')],links=[...document.querySelectorAll('.side nav a')];
+const show=()=>{
+  const id=decodeURIComponent(location.hash.slice(1))||'overview',el=document.getElementById(id);
+  const s=el&&el.closest('main>section')||secs[0];
+  for(const x of secs)x.hidden=x!==s;
+  for(const a of links)a.getAttribute('href')==='#'+s.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  const cur=links.find(a=>a.hasAttribute('aria-current')),bar=cur.closest('.side');
+  bar.scrollLeft=cur.offsetLeft-bar.clientWidth/2+cur.offsetWidth/2;
+  document.title=(s.id==='overview'?'':s.querySelector('h2').textContent+' · ')+'Jema Beatrix Antonio';
+  if(el&&el!==s){filter('all');el.scrollIntoView()}else scrollTo(0,0);
+};
+const btns=[...document.querySelectorAll('.filters button')];
+const filter=f=>{
+  for(const b of btns)b.setAttribute('aria-pressed',b.dataset.f===f);
+  for(const li of document.querySelectorAll('.certs>li'))li.hidden=f!=='all'&&li.dataset.k!==f;
+};
+for(const b of btns)b.addEventListener('click',()=>filter(b.dataset.f));
+// Current role runs to today; the part of the master's still ahead is hatched.
+const d=new Date(),now=Math.min(2028,d.getFullYear()+(d.getMonth()+d.getDate()/31)/12);
+for(const u of document.querySelectorAll('.t u[data-s]'))u.style.width=(now-u.dataset.s)*10+'%';
+const m=document.querySelector('.row[href="#masters"] u');
+if(now<2027.33){m.classList.add('exp');m.style.setProperty('--now',(now-2025.59)/(2027.33-2025.59)*100+'%')}
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>

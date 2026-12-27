@@ -1,5 +1,7 @@
 # Jema Beatrix Antonio
 
+**[Open my portfolio](https://beaantonio.github.io/beaantonio/)**
+
 Licensed geologist working in GIS, remote sensing and data analysis, based in the Philippines.
 
 I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on forecasting agricultural drought and corn yield in Cagayan, my home province.
