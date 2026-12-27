@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap">
 <style>
-:root{color-scheme:light;--ink:#10262b;--soft:#4c6166;--line:#d9e2e3;--deep:#063f49;--edu:#0a7fa8;--work:#d9541e;--vol:#6d4fb3}
+:root{color-scheme:light;--ink:#10262b;--soft:#4c6166;--line:#d9e2e3;--deep:#063f49;--work:#d9541e}
 *{box-sizing:border-box;min-width:0}
 html{height:100%;scroll-padding-top:24px}
 body{margin:0;min-height:100%;display:grid;grid-template-columns:232px minmax(0,1fr);background:#fff;color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif}
@@ -27,19 +27,12 @@ h3{font-size:18px;line-height:1.3;margin:0}
 main{padding:clamp(24px,4vw,52px) clamp(16px,4.5vw,64px) 64px;max-width:1240px}
 .js section[hidden]{display:none}section+section{margin-top:72px}.js section+section{margin-top:0}
 .lead{font-size:18px;max-width:62ch;margin:14px 0 0}.intro{color:var(--soft);max-width:64ch;margin:0 0 28px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:32px 0 40px;padding:0;list-style:none;border-block:1px solid var(--line)}
-.facts a{display:block;padding:16px 12px 16px 0;color:var(--soft);text-decoration:none;height:100%}
-.facts b{display:block;color:var(--ink);font-size:32px;font-stretch:82%;line-height:1.1;font-weight:680}.facts a:hover,.facts a:hover b{color:var(--work)}
-.tl h3{font-size:15px;margin:18px 0 4px;display:flex;align-items:center;gap:8px}.tl h3 b{width:12px;height:12px;border-radius:3px;background:var(--c)}
-.edu{--c:var(--edu)}.work{--c:var(--work)}.vol{--c:var(--vol)}
-.row,.axis{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr) 128px;gap:16px;align-items:center}
-.row{min-height:32px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.25;border-radius:6px}
-.row:hover{background:#f0f6f6;color:var(--ink)}.row:hover .n{text-decoration:underline}
-.d{color:var(--soft);font-size:13px}
-.t{position:relative;height:32px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 10%)}
-.t u{position:absolute;top:9px;height:14px;min-width:6px;border-radius:4px;background:var(--c)}
-.t u.exp::after{content:"";position:absolute;inset:0 0 0 var(--now);border-radius:0 4px 4px 0;background:repeating-linear-gradient(115deg,#fff 0 3px,transparent 3px 7px)}
-.axis div{position:relative;height:20px}.axis i{position:absolute;font-style:normal;font-size:13px;color:var(--soft);transform:translateX(-2px)}
+.dash{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:36px}
+.panel{grid-column:span 3;background:#edf4f4;border-radius:12px;padding:22px 24px}.panel.deep{background:var(--deep);color:#d3e6e8}
+.panel h2{font-size:24px}.panel ul{list-style:none;margin:0;padding:0}
+.panel li a{display:block;padding:10px 0;color:inherit;text-decoration:none;line-height:1.4}.panel strong{display:block;font-size:17px;line-height:1.3;color:var(--ink)}.deep strong{color:#fff}
+.panel span{display:block;font-size:14px;opacity:.85}.panel li a:hover strong,.num:hover strong{text-decoration:underline}
+.num{grid-column:span 2;color:var(--soft);text-decoration:none;line-height:1.4}.num:hover{color:var(--soft);background:#e0ecec}.num b{display:block;font-size:44px;font-stretch:82%;line-height:1.05;color:var(--work);font-weight:680;margin-bottom:6px}
 article{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:22px 0;border-top:1px solid var(--line)}
 article:target h3{color:var(--work)}
 .when{margin:2px 0 0;color:var(--soft);font-size:15px}.sub{margin:2px 0 0;color:var(--soft)}
@@ -54,11 +47,10 @@ button:hover{border-color:var(--deep)}button[aria-pressed=true]{background:var(-
 .certs>li>a{color:var(--ink);text-decoration:none;line-height:1.3;display:block}.certs>li>a:hover strong{text-decoration:underline;color:#006a75}.certs>li>a:hover img{border-color:var(--deep)}
 .certs p{margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.45}
 details{font-size:15px;margin-top:6px}summary{cursor:pointer;color:#006a75;min-height:32px}details ul{padding-left:18px;margin:4px 0}
-figure{margin:16px 0 0}img,video{max-width:100%;height:auto}figcaption{color:var(--soft);font-size:15px;margin-top:8px;max-width:70ch}.tall img{max-width:300px}
+figure{margin:16px 0 0}img,video{max-width:100%;height:auto}figcaption{color:var(--soft);font-size:15px;margin-top:8px;max-width:70ch}.tall img{max-width:300px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:660px}
 .map{margin:0 0 52px}.map h3{font-size:22px;font-stretch:82%;font-weight:680;margin-bottom:12px}.map img,.map video{display:block;width:100%;border:1px solid var(--line)}
 .map.portrait{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:0 32px;align-items:end}.map.portrait h3{grid-column:1/-1}
 footer{grid-column:2;padding:20px clamp(16px,4.5vw,64px) 32px;color:var(--soft);font-size:15px}
-@media(max-width:1080px){.axis i:nth-child(even){display:none}}
 @media(max-width:900px){
  body{display:block}html{scroll-padding-top:76px}
  .side{height:auto;z-index:2;padding:8px max(8px,calc(4.5vw - 12px));flex-direction:row;gap:2px;overflow-x:auto;scrollbar-width:none}
@@ -67,9 +59,7 @@ footer{grid-column:2;padding:20px clamp(16px,4.5vw,64px) 32px;color:var(--soft);
 }
 @media(min-width:901px){.side nav{display:block}}
 @media(max-width:640px){
- .facts{grid-template-columns:1fr 1fr}.facts li:nth-child(-n+2){border-bottom:1px solid var(--line)}
- .row{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:7px 0 4px}.row .t{grid-row:2;grid-column:1/-1;height:18px}.row .t u{top:3px;height:11px}
- .axis{display:block}.axis i:nth-child(even){display:none}.d{text-align:right}
+ .panel,.num{grid-column:1/-1}
  dl div{grid-template-columns:1fr}
 }
 @media print{.side,.filters{display:none}body{display:block}.js section[hidden]{display:block}}
@@ -88,30 +78,20 @@ footer{grid-column:2;padding:20px clamp(16px,4.5vw,64px) 32px;color:var(--soft);
 <section id="overview">
 <h1>Jema Beatrix Antonio</h1>
 <p class="lead">Licensed geologist working in GIS, remote sensing and data analysis. I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on forecasting agricultural drought and corn yield in Cagayan, my home province.</p>
-<ul class="facts">
-<li><a href="#experience"><b>4</b>work roles</a></li>
-<li><a href="#certificates"><b>12</b>trainings and courses</a></li>
-<li><a href="#maps"><b>3</b>sample maps</a></li>
-<li><a href="#volunteer"><b>6</b>volunteer and leadership roles</a></li>
-</ul>
-<h2 style="font-size:24px">Study, work and volunteering since 2018</h2>
-<div class="tl" id="tl"><div class="axis" aria-hidden="true"><span></span><div><i style="left:0.0%">2018</i><i style="left:10.0%">2019</i><i style="left:20.0%">2020</i><i style="left:30.0%">2021</i><i style="left:40.0%">2022</i><i style="left:50.0%">2023</i><i style="left:60.0%">2024</i><i style="left:70.0%">2025</i><i style="left:80.0%">2026</i><i style="left:90.0%">2027</i></div><span></span></div>
-<h3 class="edu"><b></b>Education</h3>
-<a class="row edu" href="#bs-geology"><span class="n">BS Geology, UP Diliman</span><span class="t"><u style="left:5.9%;width:39.90%"></u></span><span class="d">Aug 2018 – Jul 2022</span></a>
-<a class="row edu" href="#licensure"><span class="n">Licensure exam preparation</span><span class="t"><u style="left:45.8%;width:3.40%"></u></span><span class="d">Aug – Nov 2022</span></a>
-<a class="row edu" href="#masters"><span class="n">Master&#x27;s in climate resilience, CSU</span><span class="t"><u style="left:75.9%;width:17.40%"></u></span><span class="d">Aug 2025 – Apr 2027 (expected)</span></a>
-<h3 class="work"><b></b>Work</h3>
-<a class="row work" href="#nigs"><span class="n">Student Research Assistant, NIGS</span><span class="t"><u style="left:15.8%;width:30.00%"></u></span><span class="d">Aug 2019 – Jul 2022</span></a>
-<a class="row work" href="#novasource"><span class="n">Data Analyst, NovaSource</span><span class="t"><u style="left:50.9%;width:8.30%"></u></span><span class="d">Feb – Nov 2023</span></a>
-<a class="row work" href="#zeitview"><span class="n">Data Analyst II, Zeitview</span><span class="t"><u style="left:59.2%;width:18.20%"></u></span><span class="d">Dec 2023 – Sep 2025</span></a>
-<a class="row work" href="#global-geologica"><span class="n">Geologist, Global Geologica</span><span class="t"><u data-s="2025.74" style="left:77.4%;width:10.00%"></u></span><span class="d">Sep 2025 – present</span></a>
-<h3 class="vol"><b></b>Volunteering and leadership</h3>
-<a class="row vol" href="#covid"><span class="n">COVID Volunteer Network</span><span class="t"><u style="left:21.7%;width:1.60%"></u></span><span class="d">Mar – Apr 2020</span></a>
-<a class="row vol" href="#gems"><span class="n">UP Geology Majors&#x27; Society</span><span class="t"><u style="left:24.2%;width:10.80%"></u></span><span class="d">Jun 2020 – Jun 2021</span></a>
-<a class="row vol" href="#bangon"><span class="n">Bangon Cagayan relief drive</span><span class="t"><u style="left:28.4%;width:0.80%"></u></span><span class="d">Nov 2020</span></a>
-<a class="row vol" href="#magpasmile"><span class="n">Magpasmile and Adopt-a-School</span><span class="t"><u style="left:33.3%;width:0.90%"></u></span><span class="d">May 2021</span></a>
-<a class="row vol" href="#abulug"><span class="n">Abulug coastal assessment</span><span class="t"><u style="left:49.2%;width:2.40%"></u></span><span class="d">Dec 2022 – Feb 2023</span></a>
-<a class="row vol" href="#asci"><span class="n">Agriculture Services Convergence Initiative</span><span class="t"><u style="left:50.9%;width:2.40%"></u></span><span class="d">Feb – Apr 2023</span></a></div>
+<div class="dash">
+<div class="panel deep"><h2>Work</h2><ul>
+<li><a href="#global-geologica"><strong>Geologist</strong>Global Geologica<span>Sep 2025 – present</span></a></li>
+<li><a href="#zeitview"><strong>Data Analyst and Report Specialist II</strong>Zeitview<span>Dec 2023 – Sep 2025</span></a></li>
+<li><a href="#novasource"><strong>Data Analyst and Report Specialist</strong>NovaSource Power Services<span>Feb – Nov 2023</span></a></li>
+</ul></div>
+<div class="panel"><h2>Education</h2><ul>
+<li><a href="#masters"><strong>Master in Climate Resilience and Sustainable Development Management</strong>Cagayan State University<span>Expected Apr 2027</span></a></li>
+<li><a href="#bs-geology"><strong>Bachelor of Science in Geology</strong>University of the Philippines Diliman<span>Jul 2022</span></a></li>
+</ul></div>
+<a class="panel num" href="#certificates"><b>12</b><strong>Trainings and courses</strong>GIS, data analysis and geology</a>
+<a class="panel num" href="#maps"><b>3</b><strong>Sample maps</strong>Land cover, roads and public budget</a>
+<a class="panel num" href="#volunteer"><b>6</b><strong>Volunteer and leadership roles</strong>Coastal research, relief and outreach</a>
+</div>
 </section>
 <section id="experience"><h2>Experience</h2><p class="intro">Work for employers is described in words only, because the data and code belong to them or their clients.</p>
 <article id="global-geologica"><p class="when">Sep 2025 – present</p><div><h3>Geologist</h3><p class="sub">Global Geologica, Clark, Pampanga</p><ul><li>Lead the migration of Excel-based drilling and assay workbooks into a structured database, and manage its access, version control, backups and audit trail</li><li>Validate laboratory and drillhole data, and run exploratory data analysis on drilling and geochemical datasets</li><li>Develop and maintain WebGIS maps and dashboards that publish validated drilling, geochemical and tenement data to the exploration team</li><li>Deliver database management training for geologists (<a href="https://web.facebook.com/share/p/1cBBioange/">2026 training speakers, Facebook</a>)</li></ul></div></article><article id="zeitview"><p class="when">Dec 2023 – Sep 2025</p><div><h3>Data Analyst and Report Specialist II</h3><p class="sub">Zeitview, formerly DroneBase. Remote</p><ul><li>Delivered 300+ GIS, Python and Excel reports within 11 months, for solar sites from 1 MW to 500 MW</li><li>Performed quality assurance and quality control on drone and aerial imagery for 1 to 100 MW sites</li><li>Mentored junior data analysts in solar field imagery analysis</li></ul></div></article><article id="novasource"><p class="when">Feb – Nov 2023</p><div><h3>Data Analyst and Report Specialist</h3><p class="sub">NovaSource Power Services, Muntinlupa City</p><ul><li>Interpreted aerial imagery of solar sites across North America</li><li>Structured sites from satellite imagery into SQLite, CSV and JSON files, managing up to 15 GB of data</li></ul></div></article><article id="nigs"><p class="when">Aug 2019 – Jul 2022</p><div><h3>Student Research Assistant</h3><p class="sub">Earth Resources Laboratory, National Institute of Geological Sciences, UP Diliman</p><ul><li>Assisted in the analysis of over 50 rock and mineral samples for two petrology and petrography projects</li><li>Extracted data from 20 rock sample images with Python, Matlab and ImageJ, and applied regression and machine learning</li></ul></div></article>
@@ -141,9 +121,9 @@ footer{grid-column:2;padding:20px clamp(16px,4.5vw,64px) 32px;color:var(--soft);
 <figure class="map" id="ilocos-norte-map"><h3>Land use and land cover, Ilocos Norte, 2026 (2023 data)</h3><a href="maps/ilocos-norte-land-cover-2026.png"><img src="maps/ilocos-norte-land-cover-preview.jpg" width="1600" height="1131" loading="lazy" alt="Land use and land cover map of Ilocos Norte with the area of each class"></a><figcaption>Seven land cover classes at 10 m resolution. Trees cover 58% of the mapped province and crops 13%. Data: Esri and Impact Observatory Annual Land Use/Land Cover 2023 (Sentinel-2); boundaries from PSA/PhilGIS. Made in QGIS.</figcaption></figure>
 <figure class="map portrait" id="metro-manila-map"><h3>Major roads of Metro Manila, 2026</h3><a href="maps/metro-manila-roads-2026.png"><img src="maps/metro-manila-roads-preview.jpg" width="1000" height="1414" loading="lazy" alt="Map of the motorways, trunk roads and primary roads of Metro Manila"></a><figcaption>Every motorway, trunk and primary road in the region. Data: OpenStreetMap contributors (ODbL), November 2026. Made in QGIS.</figcaption></figure></section>
 <section id="volunteer"><h2>Volunteer work</h2><p class="intro">Coastal research, disaster relief and student leadership.</p>
-<h3 class="group">Technical programs</h3><article id="asci"><p class="when">Feb – Apr 2023</p><div><h3>Agriculture Services Convergence Initiative</h3><p class="sub">Project Volunteer, for the House of Representatives of the Philippines. Online</p><ul><li>Helped prepare a presentation on the initiative before the House of Representatives, which preceded the formation of the Ad Hoc Committee on Agriculture Services Convergence Initiative</li></ul></div></article><article id="abulug"><p class="when">Dec 2022 – Feb 2023</p><div><h3>Environmental and coastal assessment of Abulug</h3><p class="sub">Project Research Volunteer. Abulug, Cagayan</p><ul><li>Joined fieldwork in over 20 barangays with local government officials, environmental planners and local engineers</li><li>Did GIS mapping and research over two months, looking at social and environmental systems</li><li>Authored a policy recommendation paper with 10+ programs, projects, activities and engineering measures for coastal communities in Northern Cagayan</li></ul><figure><img src="volunteer/images/abulug-fishing-boats-2023.png" width="594" height="395" loading="lazy" alt="Fishing boats moored on the shore at Abulug under a grey sky"><figcaption>Fishing boats at the assessed coastal area, 21 January 2023. Photo taken by me.</figcaption></figure></div></article>
-<h3 class="group">Disaster response</h3><article id="bangon"><p class="when">Nov 2020</p><div><h3>Bangon Cagayan relief drive (Typhoon Ulysses)</h3><p class="sub">Volunteer, UP Anna Na Cagayan, with iSaved. Tuguegarao City</p><ul><li>Handled the collection, packing and distribution of basic goods to flood-affected families in Cattaggaman Nuevo, Linao Norte and Capatan</li></ul><p><a href="https://www.facebook.com/share/1DjAHMrriT/">Distribution post, Facebook</a></p></div></article><article id="covid"><p class="when">Mar – Apr 2020</p><div><h3>COVID Volunteer Network</h3><p class="sub">Volunteer. Tuguegarao City</p><ul><li>Worked with 26 youth leaders and barangay officials to help indigent families receive shelter, food and basic services</li><li>Sourced supplies and handled the accounting for P80,000 in donations</li></ul><figure class="tall"><img src="volunteer/images/covid-volunteer-network-2020.png" width="558" height="744" loading="lazy" alt="Me in a face mask handing food supplies to a resident, who is seen from behind"><figcaption>Giving food supplies to a resident at the Centro 9 barangay hall, April 2020.</figcaption></figure><p><a href="https://www.facebook.com/COVIDRRVN">COVID Volunteer Network page, Facebook</a></p></div></article>
-<h3 class="group">Leadership</h3><article id="magpasmile"><p class="when">May 2021</p><div><h3>Project Head, Magpasmile and Adopt-a-School</h3><p class="sub">UP Anna Na Cagayan. Cagayan</p><ul><li>Headed logistics, purchasing and transportation for two outreach projects that delivered 100+ sets of school and office supplies, plus food packages, to low-income families in rural Cagayan</li></ul><p><a href="https://www.facebook.com/share/p/1HUgQ5aa2b/">Outreach post, Facebook</a></p></div></article><article id="gems"><p class="when">Jun 2020 – Jun 2021</p><div><h3>Finance Executive, UP Geology Majors' Society</h3><p class="sub">University of the Philippines Diliman</p><ul><li>Led a 5-person finance and marketing team that planned income-generating projects</li><li>Created a 3-point digital strategy for immediate use during the pandemic</li><li>The organisation's funds grew by 20%</li></ul></div></article></section>
+<h3 class="group">Technical programs</h3><article id="asci"><p class="when">Feb – Apr 2023</p><div><h3>Agriculture Services Convergence Initiative</h3><p class="sub">Project Volunteer, for the House of Representatives of the Philippines. Online</p><ul><li>Helped prepare a presentation on the initiative before the House of Representatives, which preceded the formation of the Ad Hoc Committee on Agriculture Services Convergence Initiative</li></ul></div></article><article id="abulug"><p class="when">Dec 2022 – Feb 2023</p><div><h3>Environmental and coastal assessment of Abulug</h3><p class="sub">Project Research Volunteer. Abulug, Cagayan</p><ul><li>Joined fieldwork in over 20 barangays with local government officials, environmental planners and local engineers</li><li>Did GIS mapping and research over two months, looking at social and environmental systems</li><li>Authored a policy recommendation paper with 10+ programs, projects, activities and engineering measures for coastal communities in Northern Cagayan</li></ul><figure><img src="volunteer/images/abulug-field-discussion-2023.jpg" width="594" height="327" loading="lazy" alt="A participant pointing across the water at Abulug while others listen and take notes"><figcaption>Field discussion at the waterfront, 21 January 2023. Photo taken by me.</figcaption></figure><figure><img src="volunteer/images/abulug-fishing-boats-2023.png" width="594" height="395" loading="lazy" alt="Fishing boats moored on the shore at Abulug under a grey sky"><figcaption>Fishing boats at the assessed coastal area, 21 January 2023. Photo taken by me.</figcaption></figure></div></article>
+<h3 class="group">Disaster response</h3><article id="bangon"><p class="when">Nov 2020</p><div><h3>Bangon Cagayan relief drive (Typhoon Ulysses)</h3><p class="sub">Volunteer, UP Anna Na Cagayan, with iSaved. Tuguegarao City</p><ul><li>Handled the collection, packing and distribution of basic goods to flood-affected families in Cattaggaman Nuevo, Linao Norte and Capatan</li></ul><figure><div class="pair"><img src="volunteer/images/bangon-cagayan-carrying-goods-2020.jpg" width="634" height="845" loading="lazy" alt="Me and another volunteer carrying a sack of relief goods along a muddy street"><img src="volunteer/images/bangon-cagayan-handing-goods-2020.jpg" width="634" height="845" loading="lazy" alt="Me handing a bag of relief goods to a resident"></div><figcaption>Carrying and handing out relief goods in Linao Norte, Tuguegarao City, November 2020. I am in the navy shirt and face shield. White bars were added over some bystanders' eyes for privacy.</figcaption></figure><p><a href="https://www.facebook.com/share/1DjAHMrriT/">Distribution post, Facebook</a></p></div></article><article id="covid"><p class="when">Mar – Apr 2020</p><div><h3>COVID Volunteer Network</h3><p class="sub">Volunteer. Tuguegarao City</p><ul><li>Worked with 26 youth leaders and barangay officials to help indigent families receive shelter, food and basic services</li><li>Sourced supplies and handled the accounting for P80,000 in donations</li></ul><figure class="tall"><img src="volunteer/images/covid-volunteer-network-2020.png" width="558" height="744" loading="lazy" alt="Me in a face mask handing food supplies to a resident, who is seen from behind"><figcaption>Giving food supplies to a resident at the Centro 9 barangay hall, April 2020.</figcaption></figure><p><a href="https://www.facebook.com/COVIDRRVN">COVID Volunteer Network page, Facebook</a></p></div></article>
+<h3 class="group">Leadership</h3><article id="magpasmile"><p class="when">May 2021</p><div><h3>Project Head, Magpasmile and Adopt-a-School</h3><p class="sub">UP Anna Na Cagayan. Cagayan</p><ul><li>Headed logistics, purchasing and transportation for two outreach projects that delivered 100+ sets of school and office supplies, plus food packages, to low-income families in rural Cagayan</li></ul><figure><img src="volunteer/images/magpasmile-adopt-a-school-2021.jpg" width="916" height="688" loading="lazy" alt="Volunteers and school staff with a donated printer, face masks and copier paper"><figcaption>Turnover of donated supplies at Baggao National School of Arts and Trades, Baggao, Cagayan, May 2021. I am third from the left, in the white shirt.</figcaption></figure><p><a href="https://www.facebook.com/share/p/1HUgQ5aa2b/">Outreach post, Facebook</a></p></div></article><article id="gems"><p class="when">Jun 2020 – Jun 2021</p><div><h3>Finance Executive, UP Geology Majors' Society</h3><p class="sub">University of the Philippines Diliman</p><ul><li>Led a 5-person finance and marketing team that planned income-generating projects</li><li>Created a 3-point digital strategy for immediate use during the pandemic</li><li>The organisation's funds grew by 20%</li></ul></div></article></section>
 </main>
 <script>
 {
@@ -164,11 +144,6 @@ const filter=f=>{
   for(const li of document.querySelectorAll('.certs>li'))li.hidden=f!=='all'&&li.dataset.k!==f;
 };
 for(const b of btns)b.addEventListener('click',()=>filter(b.dataset.f));
-// Current role runs to today; the part of the master's still ahead is hatched.
-const d=new Date(),now=Math.min(2028,d.getFullYear()+(d.getMonth()+d.getDate()/31)/12);
-for(const u of document.querySelectorAll('.t u[data-s]'))u.style.width=(now-u.dataset.s)*10+'%';
-const m=document.querySelector('.row[href="#masters"] u');
-if(now<2027.33){m.classList.add('exp');m.style.setProperty('--now',(now-2025.59)/(2027.33-2025.59)*100+'%')}
 addEventListener('hashchange',show);show();
 }
 </script>
