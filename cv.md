@@ -25,7 +25,7 @@
 
 Work for employers is described in words only, because the data and code belong to them or their clients.
 
-**Geologist, Global Geologica** · Clark, Pampanga · Sep 2025 – present
+**Geologist, Global Geologica** (employer of record: Mercantile Venture Partners Asia Pacific, Inc.) · Clark, Pampanga · Sep 2025 – present
 - Perform exploratory data analysis on drilling and geochemical datasets, including summary statistics, distribution assessment, log-transformation, outlier detection, and grade analysis by domain and lithology with sample-length weighting, compositing, and top-cut assessment
 - Lead the migration of legacy Excel-based drilling and assay workbooks into a structured database environment, and manage access, version control, backups, and the audit trail thereafter
 - Validate incoming laboratory data against the submission manifest, and drillhole data for collar accuracy, survey continuity, interval gaps and overlaps, and total depth consistency
@@ -37,7 +37,7 @@ Work for employers is described in words only, because the data and code belong 
 - Generated and delivered 300+ GIS, Python, and Excel-based data reports within 11 months, analyzing solar sites ranging from 1 MW to 500 MW for the identification of potential power losses
 - Performed quality assurance and quality control (QA/QC) for 1 to 100 MW sites which are captured using drone and aerial imagery, ensuring data integrity before initiating analysis
 
-**Data Analyst and Report Specialist, NovaSource Power Services** · Muntinlupa City · Feb 2023 – Nov 2023
+**Data Analyst and Report Specialist, NovaSource Power Services** (through Northstar Solar Energy Management Philippines Inc.) · Muntinlupa City · Feb 2023 – Nov 2023
 - Analyzed and interpreted solar aerial field imagery data for sites across North America using proprietary software, ensuring accurate assessments for performance and remediation needs
 - Structured solar panel sites using satellite imagery to produce SQLite, CSV, and JSON files, generating detailed reports and managing up to 15 GB of data for quarterly site-remediation checks
 
