@@ -32,7 +32,7 @@ Work for employers is described in words only, because the data and code belong 
 - Develop and maintain interactive WebGIS maps and dashboards that publish validated drilling, geochemical, and tenement data to the exploration team for active field and project coordination
 - Deliver database management training for geologists under the Global Geologica training program, since January 2026 ([2026 training speakers, Facebook](https://web.facebook.com/share/p/1cBBioange/))
 
-**Data Analyst and Report Specialist II, Zeitview (formerly DroneBase)** · Remote · Dec 2023 – Sep 2025
+**Data Analyst and Report Specialist II, Zeitview, formerly DroneBase (through Remote Philippines Inc.)** · Remote, Philippines · Dec 2023 – Sep 2025
 - Mentored junior data analysts, providing technical explanations to ensure accuracy in solar field imagery analysis and photovoltaic assessments, supporting solution development for solar sites
 - Generated and delivered 300+ GIS, Python, and Excel-based data reports within 11 months, analyzing solar sites ranging from 1 MW to 500 MW for the identification of potential power losses
 - Performed quality assurance and quality control (QA/QC) for 1 to 100 MW sites which are captured using drone and aerial imagery, ensuring data integrity before initiating analysis
