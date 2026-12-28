@@ -63,43 +63,43 @@ Each title opens its certificate.
 
 | Date | Certificate | Issued by |
 |---|---|---|
-| 30 Oct 2026 | [Spatial Data Science: The New Frontier in Analytics](https://github.com/beaantonio/beaantonio/blob/main/certificates/esri-spatial-data-science-2026.pdf) (MOOC, 6 weeks) | Esri |
-| 13 – 22 Jan 2025 | [Graduate Training Program](https://github.com/beaantonio/beaantonio/blob/main/certificates/global-geologica-graduate-training-2025.png) (trainee) | Global Geologica |
-| 30 Dec 2024 | [Google Data Analytics Professional Certificate](https://github.com/beaantonio/beaantonio/blob/main/certificates/google-data-analytics-2024.pdf) ([8 course certificates](https://github.com/beaantonio/beaantonio/tree/main/certificates/google-data-analytics-courses)) | Google, through Coursera |
-| 1 Jun – 30 Aug 2024 | [Power BI Data Analytics Internship](https://github.com/beaantonio/beaantonio/blob/main/certificates/datasense-power-bi-internship-2024.pdf) (240 hours). Built one dashboard for monitoring student progress and one on disaster-affected populations and carbon emissions for Sustainable Development Goal 13 | DataSense Analytics |
-| 30 Apr 2024 | [Microsoft Power BI Data Analyst Professional](https://github.com/beaantonio/beaantonio/blob/main/certificates/datasense-power-bi-data-analyst-2024.pdf) (40 hours) | DataSense Analytics |
-| 23 Mar 2024 | [Open Field Mapping Tools for Individual and Coordinated Projects](https://github.com/beaantonio/beaantonio/blob/main/certificates/hot-open-field-mapping-tools-2024.pdf) | Open Mapping Guru, Humanitarian OpenStreetMap Team / Open Mapping Hub Asia-Pacific |
-| 1 Mar 2024 | [Collecting and Sharing Open Drone Imagery for Mapping](https://github.com/beaantonio/beaantonio/blob/main/certificates/hot-open-drone-imagery-2024.pdf) | Open Mapping Guru, Humanitarian OpenStreetMap Team / Open Mapping Hub Asia-Pacific |
-| 1 Feb 2024 | [Microsoft Office Specialist: Excel Associate (MO-200) Certification Training Program](https://github.com/beaantonio/beaantonio/blob/main/certificates/datasense-excel-mo200-2024.pdf) (40 hours) | DataSense Analytics |
-| 22 Jan 2024 | [Data Analysis in Excel](https://github.com/beaantonio/beaantonio/blob/main/certificates/datacamp-data-analysis-in-excel-2024.pdf) (3 hours) | DataCamp |
-| 11 Oct 2023 | [Intermediate SQL](https://github.com/beaantonio/beaantonio/blob/main/certificates/datacamp-intermediate-sql-2023.pdf) (4 hours) | DataCamp |
-| 7 Oct 2023 | [Introduction to SQL](https://github.com/beaantonio/beaantonio/blob/main/certificates/datacamp-introduction-to-sql-2023.pdf) (2 hours) | DataCamp |
-| 29 Sep 2023 | [Introduction to Tableau](https://github.com/beaantonio/beaantonio/blob/main/certificates/datacamp-introduction-to-tableau-2023.pdf) (6 hours) | DataCamp |
+| 30 Oct 2026 | [Spatial Data Science: The New Frontier in Analytics](https://github.com/beaantonio/jemaantonio/blob/main/certificates/esri-spatial-data-science-2026.pdf) (MOOC, 6 weeks) | Esri |
+| 13 – 22 Jan 2025 | [Graduate Training Program](https://github.com/beaantonio/jemaantonio/blob/main/certificates/global-geologica-graduate-training-2025.png) (trainee) | Global Geologica |
+| 30 Dec 2024 | [Google Data Analytics Professional Certificate](https://github.com/beaantonio/jemaantonio/blob/main/certificates/google-data-analytics-2024.pdf) ([8 course certificates](https://github.com/beaantonio/jemaantonio/tree/main/certificates/google-data-analytics-courses)) | Google, through Coursera |
+| 1 Jun – 30 Aug 2024 | [Power BI Data Analytics Internship](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datasense-power-bi-internship-2024.pdf) (240 hours). Built one dashboard for monitoring student progress and one on disaster-affected populations and carbon emissions for Sustainable Development Goal 13 | DataSense Analytics |
+| 30 Apr 2024 | [Microsoft Power BI Data Analyst Professional](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datasense-power-bi-data-analyst-2024.pdf) (40 hours) | DataSense Analytics |
+| 23 Mar 2024 | [Open Field Mapping Tools for Individual and Coordinated Projects](https://github.com/beaantonio/jemaantonio/blob/main/certificates/hot-open-field-mapping-tools-2024.pdf) | Open Mapping Guru, Humanitarian OpenStreetMap Team / Open Mapping Hub Asia-Pacific |
+| 1 Mar 2024 | [Collecting and Sharing Open Drone Imagery for Mapping](https://github.com/beaantonio/jemaantonio/blob/main/certificates/hot-open-drone-imagery-2024.pdf) | Open Mapping Guru, Humanitarian OpenStreetMap Team / Open Mapping Hub Asia-Pacific |
+| 1 Feb 2024 | [Microsoft Office Specialist: Excel Associate (MO-200) Certification Training Program](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datasense-excel-mo200-2024.pdf) (40 hours) | DataSense Analytics |
+| 22 Jan 2024 | [Data Analysis in Excel](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datacamp-data-analysis-in-excel-2024.pdf) (3 hours) | DataCamp |
+| 11 Oct 2023 | [Intermediate SQL](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datacamp-intermediate-sql-2023.pdf) (4 hours) | DataCamp |
+| 7 Oct 2023 | [Introduction to SQL](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datacamp-introduction-to-sql-2023.pdf) (2 hours) | DataCamp |
+| 29 Sep 2023 | [Introduction to Tableau](https://github.com/beaantonio/jemaantonio/blob/main/certificates/datacamp-introduction-to-tableau-2023.pdf) (6 hours) | DataCamp |
 
 ## Technical volunteer programs
 
-- **[Agriculture Services Convergence Initiative](https://github.com/beaantonio/beaantonio/blob/main/volunteer/agriculture-services-convergence-initiative.md)** · Project Volunteer · Feb – Apr 2023<br>
+- **[Agriculture Services Convergence Initiative](https://github.com/beaantonio/jemaantonio/blob/main/volunteer/agriculture-services-convergence-initiative.md)** · Project Volunteer · Feb – Apr 2023<br>
   Helped prepare a presentation before the House of Representatives of the Philippines
-- **[Environmental and coastal assessment of Abulug, Cagayan](https://github.com/beaantonio/beaantonio/blob/main/volunteer/abulug-coastal-assessment.md)** · Project Research Volunteer · Dec 2022 – Feb 2023<br>
+- **[Environmental and coastal assessment of Abulug, Cagayan](https://github.com/beaantonio/jemaantonio/blob/main/volunteer/abulug-coastal-assessment.md)** · Project Research Volunteer · Dec 2022 – Feb 2023<br>
   Fieldwork in over 20 barangays, GIS mapping and a policy recommendation paper
 
 ## Disaster response volunteer engagements
 
-- **[Bangon Cagayan relief drive (Typhoon Ulysses)](https://github.com/beaantonio/beaantonio/blob/main/volunteer/bangon-cagayan-relief-drive.md)** · Volunteer, UP Anna Na Cagayan · Nov 2020<br>
+- **[Bangon Cagayan relief drive (Typhoon Ulysses)](https://github.com/beaantonio/jemaantonio/blob/main/volunteer/bangon-cagayan-relief-drive.md)** · Volunteer, UP Anna Na Cagayan · Nov 2020<br>
   Collected, packed and distributed goods to flood-affected families in Tuguegarao City
-- **[COVID Volunteer Network](https://github.com/beaantonio/beaantonio/blob/main/volunteer/covid-volunteer-network.md)** · Volunteer · Mar – Apr 2020<br>
+- **[COVID Volunteer Network](https://github.com/beaantonio/jemaantonio/blob/main/volunteer/covid-volunteer-network.md)** · Volunteer · Mar – Apr 2020<br>
   Sourced supplies and handled the accounting for P80,000 in donations
 
 ## Management and leadership
 
-- **[Magpasmile and Adopt-a-School](https://github.com/beaantonio/beaantonio/blob/main/volunteer/magpasmile-adopt-a-school.md)** · Project Head, UP Anna Na Cagayan · May 2021<br>
+- **[Magpasmile and Adopt-a-School](https://github.com/beaantonio/jemaantonio/blob/main/volunteer/magpasmile-adopt-a-school.md)** · Project Head, UP Anna Na Cagayan · May 2021<br>
   Headed logistics, purchasing and transportation for two outreach projects
-- **[UP Geology Majors' Society](https://github.com/beaantonio/beaantonio/blob/main/volunteer/up-geology-majors-society.md)** · Finance Executive · Jun 2020 – Jun 2021<br>
+- **[UP Geology Majors' Society](https://github.com/beaantonio/jemaantonio/blob/main/volunteer/up-geology-majors-society.md)** · Finance Executive · Jun 2020 – Jun 2021<br>
   Led a 5-person finance and marketing team
 
 ## Networks and memberships
 
-- **[Member, Geological Society of the Philippines](https://github.com/beaantonio/beaantonio/blob/main/certificates/geological-society-philippines-oath-2022.png)** · Dec 2022 – present
+- **[Member, Geological Society of the Philippines](https://github.com/beaantonio/jemaantonio/blob/main/certificates/geological-society-philippines-oath-2022.png)** · Dec 2022 – present
 
 ## Communication and intercultural skills
 
