@@ -32,13 +32,10 @@ main{padding:var(--pad) var(--pad) 96px}
 .js section[hidden]{display:none}section+section{margin-top:96px}.js section+section{margin-top:0}
 .intro{color:var(--soft);max-width:60ch;margin-top:18px}
 
-.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 24px;min-height:min(calc(100vh - var(--pad)*2),920px)}
-.hero h1{grid-area:1/1;position:relative;z-index:1;pointer-events:none}
-.hero h1 span{display:block}
-.me{grid-area:2/1;display:grid;grid-template-columns:minmax(130px,200px) minmax(0,44ch);gap:24px;align-items:start;align-self:end;padding-top:32px}
-.me p{font-size:19px;line-height:1.5}
-.province{grid-area:1/2/3/3;margin:0;width:min(40vw,calc((100vh - var(--pad)*2 - 60px)*.62),540px);min-width:340px;align-self:start}
-.province a{display:block}.province figcaption{font-size:16px;margin-top:10px}
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:32px clamp(28px,4vw,64px)}
+.hero h1{grid-area:1/1}.hero h1 span{display:block}
+.hero p{grid-area:2/1;width:0;min-width:100%;font-size:21px;line-height:1.5;align-self:end}
+.hero img{grid-area:1/2/3/3;width:100%;height:100%;max-height:820px;object-fit:cover;object-position:50% 40%}
 .now{display:grid;grid-template-columns:3fr 2fr;gap:56px clamp(32px,5vw,80px);margin-top:clamp(64px,9vw,120px)}
 .now h2{font-size:60px;margin-bottom:22px}
 .now ul{list-style:none;margin:0;padding:0}.now li+li{margin-top:26px}
@@ -74,16 +71,15 @@ details{font-size:16px;margin-top:6px}summary{cursor:pointer;min-height:32px;col
 .night a{grid-area:1/2/3/3}.night h3{margin:0}.night figcaption{color:var(--road);align-self:end}.night :focus-visible{outline-color:var(--road)}
 #maps h2{max-width:9em}#maps .jump+.group{margin-top:56px}
 @media(max-width:1000px){
- .hero{grid-template-columns:minmax(0,1fr) minmax(0,42%);min-height:0}.province{min-width:0;width:100%;grid-area:1/2/2/3}
- .me{grid-area:2/1/3/3}article,dl div{grid-template-columns:minmax(0,1fr)}
+ article,dl div{grid-template-columns:minmax(0,1fr)}
 }
-@media(max-width:760px){
+@media(max-width:900px){
  body{display:block;font-size:17px}
  .side{position:static;height:auto;padding:12px var(--pad);border-right:0;border-bottom:2px solid var(--ink)}
  nav{flex-flow:row wrap;gap:0 20px;height:auto;font-size:22px}nav .out{margin:0}
  h1{font-size:clamp(84px,33vw,240px)}h2{font-size:clamp(56px,17vw,100px)}.group,.now h2{font-size:48px}
- .hero{display:block}.me{grid-template-columns:120px minmax(0,1fr);gap:16px;padding-top:24px}.me p{font-size:17px}
- .province{margin-top:36px}.now,.awards,.night{grid-template-columns:minmax(0,1fr)}.night a{grid-area:auto}
+ .hero{display:flex;flex-direction:column;gap:24px}.hero p{width:auto;font-size:18px;align-self:auto}.hero img{width:min(100%,480px);height:auto;aspect-ratio:1;order:1}.hero p{order:2}
+ .now,.awards,.night{grid-template-columns:minmax(0,1fr)}.night a{grid-area:auto}
 }
 @media print{.side,.filters{display:none}body{display:block}.js section[hidden]{display:block}}
 </style>
@@ -100,8 +96,8 @@ details{font-size:16px;margin-top:6px}summary{cursor:pointer;min-height:32px;col
 <section id="overview">
 <div class="hero">
 <h1><span>Jema</span> <span>Beatrix</span> <span>Antonio</span></h1>
-<div class="me"><img src="site/jema-beatrix-antonio.jpg" width="800" height="800" alt="Portrait of Jema Beatrix Antonio"><p>Licensed geologist working in GIS, remote sensing and data analysis. I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on monitoring rainfall and connecting it to corn yield in Cagayan, my home province.</p></div>
-<figure class="province"><a href="#ilocos-norte-map"><img src="site/ilocos-norte-hero.jpg" width="1100" height="1731" alt="My land cover map of Ilocos Norte: green forest in the east, orange cropland and red towns along the rivers and coast"></a><figcaption>Land cover of Ilocos Norte, a map I made in QGIS. <a href="#ilocos-norte-map">See it in full</a></figcaption></figure>
+<p>Licensed geologist working in GIS, remote sensing and data analysis. I build WebGIS maps, dashboards and Python tools that check drilling and geochemical data. I am also finishing a master's in climate resilience, with a thesis on monitoring rainfall and connecting it to corn yield in Cagayan, my home province.</p>
+<img src="site/jema-beatrix-antonio.jpg" width="800" height="800" alt="Portrait of Jema Beatrix Antonio">
 </div>
 <div class="now">
 <div><h2>Work</h2><ul>
